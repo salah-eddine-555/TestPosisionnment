@@ -1,0 +1,81 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #f5f5f5 !important;
+}
+
+header{
+    background-color: #27AE60;
+    display: flex;
+    color: white;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+}
+header nav ul li{
+    list-style: none;
+}
+header nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    transition: 0.9s;
+}
+header nav ul li a:hover{
+    font-size: 25px;
+    color: blue;
+}
+
+.Prochain_match{
+    margin: 30px;
+    padding: 15px;
+    border-left: 4px solid  red;
+    background-color: white;
+    /* pour le box showdow (n'est pas fonctionne) j'ai oblie comment interger le ce ci a  memorisee */
+    box-shadow: 0 2px 5 rgb(0, 0, 0, 0.1);
+   
+}
+
+.reservation form{
+    width: 96%;
+    margin-top: 85px;
+    margin-left: 20px;
+
+}
+.reservation form div{
+    width: 100%;
+    margin-top: 15px;
+}
+.reservation form input{
+    width: 100%;
+    padding: 10px;
+    border-radius:5px;
+    border: 2px solid gray;
+
+}
+.reservation form div select{
+    width: 100%;
+    padding: 10px;
+}
+textarea {
+    width: 100%;
+    padding: 10px;
+}
+
+
+footer{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    background-color: #3a3939;
+    color: white;
+    font-size: 20px;
+    height: 80px;
+    align-items: center;
+}   
